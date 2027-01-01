@@ -6,6 +6,7 @@
 *.tfstate.*
 *state.backup
 **.tfstate.backup
+terraform.tfstate
 
 # Saved plans  
 *.tfplan
