@@ -1,0 +1,9 @@
+aws_region = "value"
+aws_profile = "value"
+
+project_name = "value"
+environment = "value"
+
+
+availability_zone = "value"
+instance_type = "value"

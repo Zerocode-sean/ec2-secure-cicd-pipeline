@@ -1,0 +1,28 @@
+# Provider and modules
+.terraform/
+
+# state files
+*.tfstate
+*.tfstate.*
+*state.backup
+**.tfstate.backup
+
+# Saved plans  
+*.tfplan
+
+# logs 
+crash.log
+*.log
+
+#local override files
+override.tf
+override.tf.json
+*__override.tf
+*__override.tf.json
+.terraformrc
+terraform.rc
+
+# Keys and sensitive files
+*.pem 
+*.key
+.env 
