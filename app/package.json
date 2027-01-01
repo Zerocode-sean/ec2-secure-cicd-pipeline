@@ -1,0 +1,14 @@
+{
+  "name": "ec2-secure-cicd-app",
+  "version": "1.0.0",
+  "description": "A lightweight Node.js application for a secure AWS EC2 CI/CD deployment project",
+  "main": "app.js",
+  "scripts": {
+    "start": "node app.js",
+    "test":  "node --test"
+  },
+  "engines": {
+    "node": ">=20"
+  },
+  "license": "MIT"
+}
